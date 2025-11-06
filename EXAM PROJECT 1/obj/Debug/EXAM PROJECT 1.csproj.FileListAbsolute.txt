@@ -1,0 +1,36 @@
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM PROJECT 1.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmreset.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.frmolupload.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmalupload.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmrecorrectionregister.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmUSER_LOGIN_BEGIN.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmuserchoose.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmexamresults.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmadminlogin.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmgrade5scholarshipexamresultupload.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmuseroradmin.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmstudentdetails.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmpasswordorusername.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmuserlogin.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Properties.Resources.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM PROJECT 1.csproj.GenerateResource.cache
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM PROJECT 1.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\bin\Debug\EXAM PROJECT 1.exe.config
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\bin\Debug\EXAM PROJECT 1.exe
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\bin\Debug\EXAM PROJECT 1.pdb
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM PROJECT 1.exe
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM PROJECT 1.pdb
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmadminselection.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.Frmexamtypeofresultupload.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmSHOW_RESULTS.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmGRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmORDINARY_LEVEL_RESULT_SHEET.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmADVANCED_LEVEL_EXAM_RESULT_SHEET.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmCANCELL_RESULT.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmShow_EXAM_STUDENT_List.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmSHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmUPDATE_SELECTION.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmRECORRECTION_LIST_SHOW.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmSHOW_OL_EXAM_RESULT_SHEET.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmSHOW_AL_EXAM_RESULT_SHEET.resources
+C:\Users\user\source\repos\EXAM PROJECT 1\EXAM PROJECT 1\obj\Debug\EXAM_PROJECT_1.FrmLIST_OF_RECORRECTION_STUDENTS.resources

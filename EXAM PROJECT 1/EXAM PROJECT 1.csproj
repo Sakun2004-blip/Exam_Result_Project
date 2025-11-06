@@ -1,0 +1,447 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{395F5DEA-EFA2-4EC0-897E-9D2D8B7FB806}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EXAM_PROJECT_1</RootNamespace>
+    <AssemblyName>EXAM PROJECT 1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>EXAM_PROJECT_1.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ADVANCED_LEVEL_EXAM_RESULT_SHEET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADVANCED_LEVEL_EXAM_RESULT_SHEET.Designer.cs">
+      <DependentUpon>ADVANCED_LEVEL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CANCELL_RESULT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CANCELL_RESULT.Designer.cs">
+      <DependentUpon>CANCELL_RESULT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORGOT_PASSWORD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORGOT_PASSWORD.Designer.cs">
+      <DependentUpon>FORGOT_PASSWORD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.Designer.cs">
+      <DependentUpon>GRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LIST_OF_RECORRECTION_STUDENTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LIST_OF_RECORRECTION_STUDENTS.Designer.cs">
+      <DependentUpon>LIST_OF_RECORRECTION_STUDENTS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OL_RESULT_UPLOAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OL_RESULT_UPLOAD.Designer.cs">
+      <DependentUpon>OL_RESULT_UPLOAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AL_RESULT_UPLOAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AL_RESULT_UPLOAD.Designer.cs">
+      <DependentUpon>AL_RESULT_UPLOAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ORDINARY_LEVEL_RESULT_SHEET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ORDINARY_LEVEL_RESULT_SHEET.Designer.cs">
+      <DependentUpon>ORDINARY_LEVEL_RESULT_SHEET.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RECORRECTION_LIST_SHOW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RECORRECTION_LIST_SHOW.Designer.cs">
+      <DependentUpon>RECORRECTION_LIST_SHOW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RECORRECTION_REGISTER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RECORRECTION_REGISTER.Designer.cs">
+      <DependentUpon>RECORRECTION_REGISTER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SHOW RESULTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SHOW RESULTS.Designer.cs">
+      <DependentUpon>SHOW RESULTS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SHOW_AL_EXAM_RESULT_SHEET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SHOW_AL_EXAM_RESULT_SHEET.Designer.cs">
+      <DependentUpon>SHOW_AL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Show_EXAM_STUDENT_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Show_EXAM_STUDENT_List.Designer.cs">
+      <DependentUpon>Show_EXAM_STUDENT_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.Designer.cs">
+      <DependentUpon>SHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SHOW_OL_EXAM_RESULT_SHEET.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SHOW_OL_EXAM_RESULT_SHEET.Designer.cs">
+      <DependentUpon>SHOW_OL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UPDATE_SELECTION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UPDATE_SELECTION.Designer.cs">
+      <DependentUpon>UPDATE_SELECTION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USER_LOGIN_BEGIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USER_LOGIN_BEGIN.Designer.cs">
+      <DependentUpon>USER_LOGIN_BEGIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USER_SELECTION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USER_SELECTION.Designer.cs">
+      <DependentUpon>USER_SELECTION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EXAM_RESULTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EXAM_RESULTS.Designer.cs">
+      <DependentUpon>EXAM_RESULTS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMIN_LOGIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMIN_LOGIN.Designer.cs">
+      <DependentUpon>ADMIN_LOGIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ADMIN_SELECTION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMIN_SELECTION.Designer.cs">
+      <DependentUpon>ADMIN_SELECTION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RESULTS_UPLOAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RESULTS_UPLOAD.Designer.cs">
+      <DependentUpon>RESULTS_UPLOAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Scholarship_EXAM_RESULT_UPLOAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Scholarship_EXAM_RESULT_UPLOAD.Designer.cs">
+      <DependentUpon>Scholarship_EXAM_RESULT_UPLOAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USER_OR_ADMIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USER_OR_ADMIN.Designer.cs">
+      <DependentUpon>USER_OR_ADMIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="STUDENT_DETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="STUDENT_DETAILS.Designer.cs">
+      <DependentUpon>STUDENT_DETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USERNAME_AND_PASSWORD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USERNAME_AND_PASSWORD.Designer.cs">
+      <DependentUpon>USERNAME_AND_PASSWORD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USER_LOGIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USER_LOGIN.Designer.cs">
+      <DependentUpon>USER_LOGIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ADVANCED_LEVEL_EXAM_RESULT_SHEET.resx">
+      <DependentUpon>ADVANCED_LEVEL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CANCELL_RESULT.resx">
+      <DependentUpon>CANCELL_RESULT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORGOT_PASSWORD.resx">
+      <DependentUpon>FORGOT_PASSWORD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.resx">
+      <DependentUpon>GRADE_5_SCHOLARSHIP_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LIST_OF_RECORRECTION_STUDENTS.resx">
+      <DependentUpon>LIST_OF_RECORRECTION_STUDENTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OL_RESULT_UPLOAD.resx">
+      <DependentUpon>OL_RESULT_UPLOAD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AL_RESULT_UPLOAD.resx">
+      <DependentUpon>AL_RESULT_UPLOAD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ORDINARY_LEVEL_RESULT_SHEET.resx">
+      <DependentUpon>ORDINARY_LEVEL_RESULT_SHEET.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RECORRECTION_LIST_SHOW.resx">
+      <DependentUpon>RECORRECTION_LIST_SHOW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RECORRECTION_REGISTER.resx">
+      <DependentUpon>RECORRECTION_REGISTER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SHOW RESULTS.resx">
+      <DependentUpon>SHOW RESULTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SHOW_AL_EXAM_RESULT_SHEET.resx">
+      <DependentUpon>SHOW_AL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Show_EXAM_STUDENT_List.resx">
+      <DependentUpon>Show_EXAM_STUDENT_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.resx">
+      <DependentUpon>SHOW_GRADE_5_SCHOLARSHIP_EXAM_STUDENT_LIST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SHOW_OL_EXAM_RESULT_SHEET.resx">
+      <DependentUpon>SHOW_OL_EXAM_RESULT_SHEET.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UPDATE_SELECTION.resx">
+      <DependentUpon>UPDATE_SELECTION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USER_LOGIN_BEGIN.resx">
+      <DependentUpon>USER_LOGIN_BEGIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USER_SELECTION.resx">
+      <DependentUpon>USER_SELECTION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EXAM_RESULTS.resx">
+      <DependentUpon>EXAM_RESULTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMIN_LOGIN.resx">
+      <DependentUpon>ADMIN_LOGIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMIN_SELECTION.resx">
+      <DependentUpon>ADMIN_SELECTION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RESULTS_UPLOAD.resx">
+      <DependentUpon>RESULTS_UPLOAD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Scholarship_EXAM_RESULT_UPLOAD.resx">
+      <DependentUpon>Scholarship_EXAM_RESULT_UPLOAD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USER_OR_ADMIN.resx">
+      <DependentUpon>USER_OR_ADMIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="STUDENT_DETAILS.resx">
+      <DependentUpon>STUDENT_DETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USERNAME_AND_PASSWORD.resx">
+      <DependentUpon>USERNAME_AND_PASSWORD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USER_LOGIN.resx">
+      <DependentUpon>USER_LOGIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project 2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project 3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo5.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo71.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo21.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project 31.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo11.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo51.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo61.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo72.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo14.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo31.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 10.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 12.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 121.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 13.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 131.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 132.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 16.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 101.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project picture 111.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
